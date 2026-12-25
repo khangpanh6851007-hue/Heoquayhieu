@@ -1,34 +1,37 @@
-# Heo Quay Hiếu 🐷🔥
+# HEO QUAY HIẾU
 
-Ứng dụng web giới thiệu cửa hàng, tính tiền nhanh và quản lý bài đăng/sản phẩm cho cơ sở **Heo Quay Hiếu** tại Mỏ Cày, Vĩnh Long. Được thiết kế với giao diện hiện đại, tối ưu cho cả thiết bị di động và máy tính.
+Website giới thiệu và đặt hàng trực tuyến cho **HEO QUAY HIẾU**.
 
----
+## Tính năng
 
-## 🚀 Tính năng nổi bật
+- Danh sách sản phẩm và giá bán.
+- Giỏ hàng và form đặt hàng.
+- Liên hệ qua điện thoại và Zalo.
+- Thông tin cửa hàng và đường dẫn Google Maps.
+- Khu vực quản lý đơn hàng, sản phẩm và dữ liệu lưu trên trình duyệt.
+- Nhạc nền và nút đọc giới thiệu/mô tả sản phẩm (phụ thuộc hỗ trợ âm thanh, giọng đọc và kết nối của thiết bị/trình duyệt).
 
-- **Đồng hồ & Lịch thời gian thực:** Tự động cập nhật ngày tháng năm theo định dạng tiếng Việt kèm đồng hồ kỹ thuật số.
-- **Tính tiền nhanh theo trọng lượng:** Công cụ giúp khách hàng tự động tính toán tạm tính chi phí dựa trên loại sản phẩm (heo sữa quay, heo lớn quay nguyên con, thịt quay cắt miếng) và trọng lượng (kg).
-- **Gửi đơn đặt hàng nhanh:** Hỗ trợ kết nối trực tiếp đến số Hotline / Zalo của cửa hàng để chốt đơn nhanh chóng.
-- **Hệ thống quản lý bài viết / sản phẩm (`LocalStorage`):** 
-  - Cho phép quản lý bảng tin, đăng tải sản phẩm mới kèm tiêu đề, nội dung chi tiết.
-  - Hỗ trợ tải lên hình ảnh trực tiếp (chuyển đổi Base64) và đính kèm link video.
-  - Dữ liệu lưu trữ an toàn ngay trên trình duyệt mà không cần cơ sở dữ liệu phức tạp.
-- **Liên kết mạng xã hội & bản đồ:** Tích hợp nút gọi nhanh Hotline/Zalo, truy cập Facebook cá nhân và định vị Google Maps tiện lợi.
+## Chạy website
 
----
+Website là trang HTML tĩnh, không cần cài đặt máy chủ riêng.
 
-## 🛠 Công nghệ sử dụng
+1. Đặt file `index_v9_nhac_giong_doc.html` trong thư mục gốc repository.
+2. Đổi tên file thành `index.html` để GitHub Pages tự nhận trang chủ.
+3. Push mã nguồn lên nhánh `main`.
+4. Trong GitHub, mở **Settings → Pages** và chọn **GitHub Actions** nếu chưa được chọn.
+5. Workflow `deploy.yml` sẽ tự chạy khi có push lên `main`.
 
-- **HTML5 / CSS3**
-- **Tailwind CSS** (CDN) qua script tối ưu giao diện.
-- **FontAwesome 6.4.0** cho các biểu tượng trực quan.
-- **Vanilla JavaScript (ES6+)** xử lýlogic tương tác và LocalStorage.
+## Lưu ý dữ liệu
 
----
+Dữ liệu quản trị được lưu bằng `localStorage` trên trình duyệt đang sử dụng. Dữ liệu không tự đồng bộ giữa các thiết bị hoặc người dùng và không thay thế cơ sở dữ liệu máy chủ. Không lưu thông tin bí mật hoặc dữ liệu thanh toán nhạy cảm trong website tĩnh.
 
-## 📂 Cấu trúc dự án
+## Cấu trúc repository
 
 ```text
-heo-quay-hieu/
-├── index.html       # Tệp mã nguồn chính chứa toàn bộ giao diện và logic JavaScript
-└── README.md        # Tài liệu hướng dẫn sử dụng dự án
+.
+├── index.html
+├── README.md
+└── .github/
+    └── workflows/
+        └── deploy.yml
+```
